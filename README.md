@@ -1,6 +1,6 @@
 ## Features
 
-A syntax highlighter for my own lang files :D
+A syntax highlighter for my own lang files
 
 The syntax is pretty easy. It is a key-value pair. The keys and values are always trimmed.<br>
 You can use both // and -- for comments and it highlights everything inside this things: \<example\>, which<br>
